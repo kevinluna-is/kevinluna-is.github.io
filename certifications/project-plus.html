@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Project+ certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | Project+">
+    <meta property="og:description" content="CompTIA Project+ credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/project-plus.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | Project+">
+    <meta name="twitter:description" content="CompTIA Project+ credential proof and demonstrated skills.">
+    <title>Kevin Luna | Project+</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>Project+</h1>
+        <p class="lede">
+          CompTIA Project+ validates entry-level IT project management skills
+          across project lifecycle coordination, communication planning, risk
+          management, resource management, stakeholder engagement, and project
+          documentation.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="Project+ certificate">
+        <img src="../assets/certifications/comptia-project-plus-certificate-hq.png?v=2" alt="CompTIA Project+ certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Structured delivery for technical work.</h2>
+          <p>
+            The CompTIA Project+ certification focuses on coordinating small to
+            medium-sized projects using practical project management concepts
+            that apply well in IT and cybersecurity environments.
+          </p>
+          <p>
+            For my portfolio, this credential represents the delivery side of
+            technical work: planning scope, communicating clearly, managing
+            risk, tracking resources, documenting decisions, and helping work
+            move from idea to completion.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Applied project lifecycle concepts across initiating, planning, executing, monitoring, closing, scheduling, budgeting, and quality assurance.</li>
+            <li>Reinforced communication planning, stakeholder management, resource coordination, procurement awareness, documentation, and change control practices.</li>
+            <li>Connected risk management and structured project coordination to technical delivery, operational changes, and security improvement initiatives.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Budgeting</span>
+            <span>Change Management</span>
+            <span>Excellent Communicator</span>
+            <span>Executing A Project</span>
+            <span>IT Project Management</span>
+            <span>Procurement</span>
+            <span>Project Coordination</span>
+            <span>Project Management</span>
+            <span>Project Planning</span>
+            <span>Quality Assurance</span>
+            <span>Risk Management</span>
+            <span>Scheduling</span>
+            <span>Stakeholder Management</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Kevin Luna &bull; Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -7,6 +7,7 @@
   --line: #252a33;
   --accent: #288de3;
   --accent-soft: rgba(40, 141, 227, 0.14);
+  --glow-purple: #be5cff;
   --max: 1120px;
   --section-space: clamp(4.5rem, 9vw, 7rem);
   --section-space-compact: clamp(3.25rem, 6vw, 5rem);
@@ -21,6 +22,7 @@
   --line: #526078;
   --accent: #61b5ff;
   --accent-soft: rgba(97, 181, 255, 0.16);
+  --glow-purple: #d39cff;
 }
 
 * {
@@ -29,6 +31,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: none;
 }
 
 body {
@@ -39,6 +42,11 @@ body {
   color: var(--text);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.65;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
 }
 
 body::before {
@@ -141,6 +149,25 @@ footer {
   border-bottom: 1px solid var(--line);
 }
 
+#skills,
+#certs {
+  padding-top: clamp(3rem, 6vw, 4.75rem);
+  padding-bottom: clamp(3rem, 6vw, 4.75rem);
+}
+
+#work,
+#education,
+#community,
+.about-section {
+  padding-top: clamp(3rem, 6vw, 4.75rem);
+  padding-bottom: clamp(3rem, 6vw, 4.75rem);
+}
+
+#certs {
+  padding-top: clamp(2.5rem, 4.5vw, 3.5rem);
+  padding-bottom: clamp(3.75rem, 6vw, 4.75rem);
+}
+
 .hero {
   min-height: auto;
   display: grid;
@@ -148,7 +175,7 @@ footer {
   gap: clamp(2rem, 5vw, 4rem);
   align-content: start;
   align-items: center;
-  padding-top: var(--section-space-compact);
+  padding-top: clamp(2.25rem, 4.5vw, 3.75rem);
   padding-bottom: var(--section-space-compact);
 }
 
@@ -356,7 +383,10 @@ h3 {
   gap: clamp(1.5rem, 5vw, 4rem);
   align-items: start;
   border-bottom: 0;
-  padding-top: var(--section-space-compact);
+}
+
+.about-intro h2 {
+  font-size: clamp(3.35rem, 7vw, 6.4rem);
 }
 
 .about-body {
@@ -427,8 +457,10 @@ h3 {
 
 .snapshot div {
   display: grid;
+  grid-template-rows: auto auto;
   align-content: center;
   justify-items: center;
+  row-gap: 0.42rem;
   min-height: 10rem;
   padding: 1.25rem;
   background: transparent;
@@ -440,11 +472,21 @@ h3 {
 }
 
 .snapshot span {
-  display: block;
-  color: var(--accent);
+  display: inline-block;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  color: transparent;
   font-size: clamp(1.65rem, 3.5vw, 2.45rem);
   font-weight: 800;
   line-height: 1;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
+}
+
+.snapshot p {
+  max-width: 13rem;
+  margin-bottom: 0;
+  font-size: 0.98rem;
+  line-height: 1.35;
 }
 
 .snapshot p,
@@ -479,6 +521,17 @@ h3 {
   margin-bottom: 2rem;
 }
 
+#certs .section-title.narrow {
+  max-width: 860px;
+  margin: 0 auto 1.65rem;
+  text-align: center;
+}
+
+#certs h2 {
+  font-size: clamp(1.85rem, 4vw, 3.2rem);
+  line-height: 1;
+}
+
 .section-support {
   max-width: 680px;
   color: var(--muted);
@@ -504,12 +557,22 @@ h3 {
   color: var(--muted);
 }
 
-.line-item .company-name {
-  color: var(--accent);
+.line-item .company-name,
+.education-item .meta,
+.glass-label {
+  display: inline-block;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
 }
 
 .community-item h3 {
-  color: var(--accent);
+  display: inline-block;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
 }
 
 .community-item {
@@ -584,93 +647,43 @@ h3 {
 
 .skill-groups {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+  gap: 0;
+  border-top: 1px solid rgba(37, 42, 51, 0.78);
 }
 
 .skill-group {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  border: 1px solid rgba(40, 141, 227, 0.34);
-  border-radius: 0.35rem;
-  background:
-    linear-gradient(135deg, rgba(40, 141, 227, 0.16), rgba(190, 92, 255, 0.08)),
-    rgba(16, 18, 22, 0.62);
-  backdrop-filter: blur(14px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.08),
-    0 0 0 1px rgba(255, 255, 255, 0.03),
-    0 0 24px rgba(40, 141, 227, 0.1);
-  padding: 1rem;
-  text-align: center;
-  transition:
-    border-color 180ms ease,
-    box-shadow 180ms ease,
-    transform 180ms ease,
-    background 180ms ease;
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.42fr) minmax(0, 1fr);
+  gap: clamp(1rem, 4vw, 2.5rem);
+  align-items: start;
+  border-bottom: 1px solid rgba(37, 42, 51, 0.78);
+  padding: 0.8rem 0;
 }
 
-.skill-group:hover {
-  border-color: rgba(40, 141, 227, 0.78);
-  background:
-    linear-gradient(135deg, rgba(40, 141, 227, 0.26), rgba(190, 92, 255, 0.16)),
-    rgba(21, 24, 29, 0.72);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.1),
-    inset 0 0 24px rgba(40, 141, 227, 0.08),
-    0 0 0 1px rgba(40, 141, 227, 0.1),
-    0 0 30px rgba(40, 141, 227, 0.2),
-    0 18px 46px rgba(0, 0, 0, 0.24);
-  transform: translateY(-3px);
+.skill-group h3 {
+  display: inline-block;
+  margin-bottom: 0;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  color: transparent;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
 }
 
-.skill-list {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.55rem;
-  margin-top: 0.85rem;
+.skill-line {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.8;
 }
 
-.skill-list span {
-  position: relative;
-  overflow: hidden;
-  border: 1px solid rgba(190, 92, 255, 0.42);
-  border-radius: 999px;
-  background:
-    linear-gradient(145deg, rgba(255, 255, 255, 0.09), transparent 42%),
-    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.12), transparent 28%),
-    linear-gradient(135deg, rgba(190, 92, 255, 0.22), rgba(40, 141, 227, 0.09)),
-    rgba(21, 24, 29, 0.42);
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(10px);
-  color: #e6c6ff;
-  font-size: 0.72rem;
-  font-weight: 800;
-  line-height: 1.1;
-  padding: 0.36rem 0.58rem;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.16),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
-    inset 0 0 16px rgba(190, 92, 255, 0.08),
-    0 0 10px rgba(190, 92, 255, 0.08);
-  text-shadow: 0 1px 12px rgba(255, 255, 255, 0.12);
-  transition:
-    border-color 180ms ease,
-    box-shadow 180ms ease,
-    transform 180ms ease,
-    background 180ms ease;
+
+.skill-line span + span::before {
+  content: " · ";
+  color: rgba(155, 164, 179, 0.58);
 }
 
-.skill-list span:hover {
-  border-color: rgba(190, 92, 255, 0.66);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.2),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
-    inset 0 0 18px rgba(190, 92, 255, 0.11),
-    0 0 16px rgba(190, 92, 255, 0.16);
-}
 
 .cert-status {
   border: 1px solid var(--line);
@@ -683,13 +696,14 @@ h3 {
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  gap: 0.85rem;
 }
 
 .cert-card {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   min-height: 11rem;
   border: 1px solid rgba(40, 141, 227, 0.34);
   border-radius: 0.75rem;
@@ -703,9 +717,13 @@ h3 {
     0 0 24px rgba(40, 141, 227, 0.1);
   padding: 1rem;
   text-align: center;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
   transition:
     border-color 180ms ease,
     box-shadow 180ms ease,
+    transform 180ms ease,
     background 180ms ease;
 }
 
@@ -721,6 +739,11 @@ h3 {
     0 0 30px rgba(40, 141, 227, 0.2),
     0 18px 46px rgba(0, 0, 0, 0.24);
   transform: translateY(-3px);
+}
+
+.cert-card:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 0.3rem;
 }
 
 .cert-badge {
@@ -740,15 +763,23 @@ h3 {
 .cert-badge-image {
   display: block;
   width: min(7.5rem, 100%);
-  height: 4.25rem;
-  margin: 0 auto 1.15rem;
+  height: 5rem;
+  margin: 0 auto 1rem;
   object-fit: contain;
   object-position: center;
 }
 
 .cert-badge-comptia {
-  width: min(8.4rem, 100%);
-  height: 4.9rem;
+  width: 8.4rem;
+  height: 5rem;
+}
+
+.cert-card h3 {
+  margin-bottom: 0.3rem;
+}
+
+.cert-card p {
+  margin-bottom: 0;
 }
 
 .cert-skills {
@@ -805,6 +836,332 @@ h3 {
   border-color: rgba(74, 222, 128, 0.42);
   background: rgba(74, 222, 128, 0.1);
   color: #86efac;
+}
+
+.credential-page {
+  padding-top: 0;
+}
+
+.credential-hero {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  padding-top: clamp(2.5rem, 5vw, 4rem);
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+}
+
+.credential-hero h1 {
+  max-width: 860px;
+  margin-bottom: 1.15rem;
+  font-size: clamp(1.85rem, 4vw, 3.2rem);
+  line-height: 1;
+}
+
+.credential-hero .lede {
+  max-width: 680px;
+  margin-bottom: 0;
+  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
+}
+
+.back-link {
+  display: inline-flex;
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+  width: fit-content;
+  border: 1px solid transparent;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 700;
+  padding: 0.58rem 0.85rem;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease,
+    background 180ms ease;
+}
+
+.back-link:hover {
+  border-color: transparent;
+  background: var(--surface-soft);
+  color: var(--text);
+  transform: translateY(-2px);
+}
+
+.credential-issuer {
+  display: inline-block;
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  color: transparent;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
+  text-transform: uppercase;
+}
+
+.credential-proof-stage {
+  padding-top: clamp(2.75rem, 6vw, 4.75rem);
+  padding-bottom: clamp(2.75rem, 6vw, 4.75rem);
+}
+
+.credential-proof-stage img {
+  display: block;
+  width: min(100%, 1040px);
+  margin: 0 auto;
+  border: 1px solid rgba(40, 141, 227, 0.34);
+  border-radius: 0.75rem;
+  background:
+    linear-gradient(135deg, rgba(40, 141, 227, 0.16), rgba(190, 92, 255, 0.08)),
+    rgba(16, 18, 22, 0.62);
+  backdrop-filter: blur(14px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    0 0 24px rgba(40, 141, 227, 0.1);
+}
+
+.credential-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.55fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding-top: clamp(3rem, 6vw, 4.75rem);
+  padding-bottom: clamp(3rem, 6vw, 4.75rem);
+}
+
+.credential-block {
+  padding-top: 0;
+}
+
+.credential-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.credential-list li + li {
+  margin-top: 0.85rem;
+}
+
+.credential-overview {
+  grid-row: span 2;
+}
+
+.credential-overview h2 {
+  font-size: clamp(2rem, 4vw, 3.65rem);
+}
+
+.credential-overview p {
+  max-width: 680px;
+  color: var(--muted);
+  font-size: clamp(1.04rem, 1.6vw, 1.18rem);
+}
+
+.credential-skills {
+  justify-content: flex-start;
+  margin-top: 0;
+}
+
+body.modal-open {
+  overflow: hidden;
+}
+
+.cert-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: clamp(1rem, 3vw, 2rem);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.cert-modal.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.cert-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(40, 141, 227, 0.08), transparent 36%),
+    radial-gradient(circle at 70% 60%, rgba(190, 92, 255, 0.08), transparent 32%),
+    rgba(3, 4, 7, 0.9);
+}
+
+.cert-modal-panel {
+  position: relative;
+  z-index: 1;
+  width: min(64rem, 100%);
+  max-height: none;
+  overflow: visible;
+  border: 1px solid rgba(40, 141, 227, 0.34);
+  border-radius: 0.75rem;
+  background:
+    linear-gradient(135deg, rgba(40, 141, 227, 0.16), rgba(190, 92, 255, 0.08)),
+    rgba(16, 18, 22, 0.94);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 0 0 1px rgba(255, 255, 255, 0.03),
+    0 0 34px rgba(40, 141, 227, 0.16),
+    0 30px 90px rgba(0, 0, 0, 0.42);
+  padding: clamp(1.35rem, 3vw, 2.35rem);
+  transform: translateY(0.35rem) scale(0.98);
+  transition: transform 160ms ease;
+  will-change: transform;
+}
+
+.cert-modal.is-open .cert-modal-panel {
+  transform: translateY(0) scale(1);
+}
+
+.cert-modal-close {
+  position: absolute;
+  right: 0.85rem;
+  top: 0.85rem;
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.cert-modal-close:hover,
+.cert-modal-close:focus-visible {
+  background: var(--surface-soft);
+  color: var(--accent);
+  outline: 0;
+}
+
+.cert-modal-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.cert-modal-badge {
+  display: block;
+  width: min(11rem, 100%);
+  height: 7.25rem;
+  margin-bottom: 0.55rem;
+  object-fit: contain;
+}
+
+.cert-modal-badge.cert-badge-comptia {
+  width: min(12.75rem, 100%);
+  height: 8rem;
+}
+
+.cert-modal-header h3 {
+  margin-bottom: 0;
+  font-size: clamp(1.75rem, 4vw, 2.45rem);
+  line-height: 1.05;
+}
+
+.cert-modal-header p,
+.cert-modal-summary,
+.cert-modal-list {
+  color: var(--muted);
+}
+
+.cert-modal-header p,
+.cert-modal-summary {
+  margin-bottom: 0;
+}
+
+.cert-modal-summary {
+  max-width: 54rem;
+  margin: 1.25rem auto 0;
+  font-size: clamp(1.02rem, 1.8vw, 1.16rem);
+  line-height: 1.7;
+  text-align: center;
+}
+
+.cert-modal-divider {
+  height: 1px;
+  margin: 1.3rem calc(clamp(1.35rem, 3vw, 2.35rem) * -1) 1.05rem;
+  background: rgba(40, 141, 227, 0.18);
+}
+
+.cert-modal-label {
+  display: inline-block;
+  background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
+  background-clip: text;
+  margin-bottom: 0.85rem;
+  color: transparent;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-shadow: 0 0 18px rgba(40, 141, 227, 0.14);
+  text-transform: uppercase;
+}
+
+.cert-modal-list {
+  display: grid;
+  gap: 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.58;
+}
+
+.cert-modal-list li {
+  position: relative;
+  padding-left: 1.4rem;
+}
+
+.cert-modal-list li::before {
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 0.6rem;
+  height: 1px;
+  content: "";
+  background: rgba(155, 164, 179, 0.42);
+}
+
+.cert-modal-skills-label {
+  margin-top: 1.2rem;
+}
+
+.cert-modal-skill-groups {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.cert-skill-group {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.cert-skill-group p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.cert-modal-skills {
+  justify-content: flex-start;
+  gap: 0.5rem;
+  margin-top: 0;
 }
 
 .contact {
@@ -874,6 +1231,14 @@ footer {
     grid-template-columns: 1fr;
   }
 
+  .credential-content {
+    grid-template-columns: 1fr;
+  }
+
+  .credential-hero h1 {
+    max-width: 100%;
+  }
+
   .section-title {
     position: static;
   }
@@ -890,6 +1255,20 @@ footer {
   .education-logo-mdc {
     width: min(6rem, 100%);
     max-height: 7rem;
+  }
+
+  .cert-modal {
+    align-items: start;
+    overflow: auto;
+  }
+
+  .cert-modal-panel {
+    max-height: none;
+  }
+
+  .skill-group {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
   }
 
   .snapshot div + div {

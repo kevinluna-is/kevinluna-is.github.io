@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CySA+ certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | CySA+">
+    <meta property="og:description" content="CompTIA CySA+ credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/cysa-plus.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | CySA+">
+    <meta name="twitter:description" content="CompTIA CySA+ credential proof and demonstrated skills.">
+    <title>Kevin Luna | CySA+</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>CySA+</h1>
+        <p class="lede">
+          CompTIA CySA+ validates defensive analysis skills across threat
+          detection, security monitoring, vulnerability management, incident
+          response, reporting, and the use of analytics to strengthen security
+          operations.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="CySA+ certificate">
+        <img src="../assets/certifications/comptia-cysa-plus-certificate-hq.png?v=2" alt="CompTIA CySA+ certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Defensive analysis for modern security operations.</h2>
+          <p>
+            The CompTIA CySA+ certification focuses on applying analytics,
+            threat intelligence, vulnerability management, and incident response
+            practices to detect and respond to security activity.
+          </p>
+          <p>
+            For my portfolio, this credential represents a practical step into
+            security operations work: reviewing alerts, analyzing activity,
+            prioritizing risk, supporting remediation, and communicating
+            findings clearly.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Analyzed alerts, logs, indicators, and behavioral patterns to identify suspicious activity and support response decisions.</li>
+            <li>Connected vulnerability management and threat intelligence concepts to remediation priorities based on risk, exposure, and business impact.</li>
+            <li>Built stronger security analytics habits around SIEM workflows, detection logic, triage, containment, recovery, and reporting.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Security Analytics</span>
+            <span>Behavioral Analytics</span>
+            <span>Blue Teamer</span>
+            <span>Cyber-incident Response</span>
+            <span>Cybersecurity Analytics</span>
+            <span>Cybersecurity Architecture</span>
+            <span>Cybersecurity Engineering</span>
+            <span>Reporting And Communication</span>
+            <span>Risk Management</span>
+            <span>Threat Intelligence</span>
+            <span>Threat Management</span>
+            <span>Vulnerability Analysis</span>
+            <span>Vulnerability Management</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>© Kevin Luna • Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

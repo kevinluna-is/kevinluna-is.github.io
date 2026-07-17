@@ -55,69 +55,149 @@ const certifications = [
     issuer: "ISC2",
     status: "Active",
     badge: "assets/badges/isc2-sscp.png?v=2",
-    skills: ["Access Controls", "Security Operations", "Risk Management"]
+    page: "certifications/sscp.html",
+    skills: ["Access Controls", "Application Security", "Communications Security", "Cryptography", "Incident Recovery", "Incident Response", "Network Security", "Risk Analysis", "Risk Identification", "Risk Monitoring", "Security Administration", "Security Operations", "Systems Security"],
+    skillGroups: [
+      {
+        title: "Security Operations",
+        skills: ["Security Operations", "Security Administration", "Incident Response", "Incident Recovery"]
+      },
+      {
+        title: "Risk and Controls",
+        skills: ["Access Controls", "Risk Analysis", "Risk Identification", "Risk Monitoring"]
+      },
+      {
+        title: "Systems and Communications",
+        skills: ["Systems Security", "Network Security", "Application Security", "Communications Security", "Cryptography"]
+      }
+    ],
+    summary: "The Systems Security Certified Practitioner validates hands-on knowledge for implementing, monitoring, and administering secure IT infrastructure across security operations, access controls, risk, and incident response.",
+    learned: [
+      "Applied access control concepts across authentication, authorization, least privilege, identity lifecycle management, and administrative security responsibilities.",
+      "Strengthened security operations practices for monitoring environments, responding to incidents, supporting recovery, and maintaining resilient systems.",
+      "Connected risk analysis, systems security, application security, communications security, cryptography, and network security to practical infrastructure decisions."
+    ]
   },
   {
     name: "CySA+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-cysa-plus.png",
-    skills: ["Threat Hunting", "Incident Response", "Security Analytics"]
+    page: "certifications/cysa-plus.html",
+    skills: ["Behavioral Analytics", "Blue Teamer", "Cyber-incident Response", "Cybersecurity Analytics", "Cybersecurity Architecture", "Cybersecurity Engineering", "Reporting And Communication", "Risk Management", "Threat Intelligence", "Threat Management", "Vulnerability Analysis", "Vulnerability Management"],
+    summary: "Focuses on defensive analysis, threat detection, vulnerability response, and incident handling across modern security environments.",
+    learned: [
+      "Analyzed alerts, logs, indicators, and behavioral patterns to identify suspicious activity and support response decisions.",
+      "Used vulnerability management and threat intelligence concepts to prioritize remediation based on risk, exposure, and business impact.",
+      "Built stronger security analytics habits around detection logic, correlation, SIEM workflows, triage, containment, recovery, and reporting."
+    ]
   },
   {
     name: "PenTest+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-pentest-plus.png",
-    skills: ["Penetration Testing", "Vulnerability Assessment", "Exploitation"]
+    page: "certifications/pentest-plus.html",
+    skills: ["Attacks And Exploits", "Cybersecurity Compliance", "Embedded Device Testing", "Exfiltration", "Framework NIST", "GDPR Compliance", "HITRUST Compliance", "Information Gathering", "MITRE ATT&CK", "PCI-DSS Compliance", "Penetration Testing", "Planning And Scoping", "Reconnaissance", "Red Teamer", "Reporting And Communication", "Secure Code Analysis", "SOC 2 Compliance", "Vulnerability Assessment", "Vulnerability Identification", "Vulnerability Management", "Web Application Testing"],
+    summary: "Covers penetration testing methodology, vulnerability validation, exploitation concepts, reporting, and remediation guidance.",
+    learned: [
+      "Built familiarity with planning, scoping, rules of engagement, and documentation for structured security assessments.",
+      "Validated vulnerabilities through practical testing methodology, controlled exploitation concepts, and evidence collection.",
+      "Connected offensive testing techniques to defensive improvement by translating findings into clear reports, prioritized remediation, and risk reduction."
+    ]
   },
   {
     name: "Security+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-security-plus.png",
-    skills: ["Security Operations", "Threat Detection", "Risk Management"]
+    page: "certifications/security-plus.html",
+    skills: ["Access Control", "Cryptography", "Cyber Forensics", "Data Security", "Disaster Recovery Planning", "Firewall Configuration", "Information Security Management", "Malware Identification", "Mobile Device Security", "Network Security", "Security Awareness", "Security Configuration", "Security Management", "Security Policies", "Threat Detection", "Threat Management"],
+    summary: "Establishes core security knowledge across threats, architecture, operations, identity, risk, and governance.",
+    learned: [
+      "Established foundational knowledge for identifying and addressing threats, attacks, vulnerabilities, and common defensive control gaps.",
+      "Connected risk management, threat management, cryptography, secure configuration, and network security concepts to practical security operations.",
+      "Reinforced security awareness, policy, incident readiness, and core protection practices used to support resilient enterprise environments."
+    ]
   },
   {
     name: "Network+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-network-plus.png",
-    skills: ["Network Infrastructure", "Troubleshooting", "Secure Connectivity"]
+    page: "certifications/network-plus.html",
+    skills: ["BCDR", "Cloud Networking", "DHCP", "Domain Name System (DNS)", "Infrastructure As Code (IaC)", "Network Management", "Network Security", "Network Troubleshooting", "Routing And Switching", "Software Defined Networking", "System/Network Configuration", "Virtualization", "Virtual Private Networking (VPN)", "Vulnerability Management", "Wide Area Network (WAN)", "Wireless Networks", "Wireless Technologies"],
+    summary: "Builds foundational networking knowledge across infrastructure, protocols, troubleshooting, operations, and secure connectivity.",
+    learned: [
+      "Strengthened understanding of routing, switching, DNS, DHCP, WAN connectivity, VPNs, wireless networks, virtualization, and core network services.",
+      "Practiced structured network troubleshooting across connectivity, configuration, performance, availability, and secure access scenarios.",
+      "Connected network management, network security, cloud networking, vulnerability management, and resilient infrastructure concepts to operational support work."
+    ]
   },
   {
     name: "A+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-a-plus.png",
-    skills: ["Endpoint Support", "Hardware", "Operating Systems"]
+    page: "certifications/a-plus.html",
+    skills: ["Backup And Recovery", "Cloud Computing", "Cybersecurity", "Help Desk", "IT Support", "Linux", "Mac Support", "Mobile Device Support", "Networking", "Operating Systems (OS)", "System Configuration (SC)", "Systems Administration", "Technical Support", "Troubleshooting", "Virtualization"],
+    summary: "Covers endpoint support fundamentals across hardware, operating systems, troubleshooting, security, and service workflows.",
+    learned: [
+      "Built foundational knowledge across endpoint support, operating systems, device configuration, mobile support, cloud concepts, virtualization, and user-facing troubleshooting.",
+      "Practiced practical support workflows for diagnosing system issues, restoring services, documenting findings, and communicating clearly with users.",
+      "Connected IT support fundamentals to cybersecurity basics such as malware identification, secure configuration, privacy awareness, backup, and recovery."
+    ]
   },
   {
     name: "Project+",
     issuer: "CompTIA",
     status: "Active",
     badge: "assets/badges/comptia-project-plus.png",
-    skills: ["Project Management", "Risk Planning", "Delivery Coordination"]
+    page: "certifications/project-plus.html",
+    skills: ["Budgeting", "Change Management", "Excellent Communicator", "Executing A Project", "IT Project Management", "Procurement", "Project Coordination", "Project Management", "Project Planning", "Quality Assurance", "Risk Management", "Scheduling", "Stakeholder Management"],
+    summary: "Supports structured planning, coordination, communication, risk tracking, and delivery across technical projects.",
+    learned: [
+      "Applied project lifecycle concepts across initiating, planning, executing, monitoring, closing, scheduling, budgeting, and quality assurance.",
+      "Reinforced communication planning, stakeholder management, resource coordination, procurement awareness, documentation, and change control practices.",
+      "Connected risk management and structured project coordination to technical delivery, operational changes, and security improvement initiatives."
+    ]
   },
   {
     name: "ITIL 4 Foundation",
     issuer: "PeopleCert",
     status: "Active",
     badge: "assets/badges/itil-4-foundation.png",
-    skills: ["Service Management", "IT Operations", "Process Improvement"]
+    page: "certifications/itil-4-foundation.html",
+    skills: ["Service Management Concepts", "Service Value System", "Four Dimensions Of Service Management", "Guiding Principles", "Service Value Chain", "ITIL Practices", "Continual Improvement", "Service Level Agreements", "Incident Management", "Problem Management", "Information Security Management", "Service Desk", "Service Delivery Management", "Stakeholder Management", "Risk Management"],
+    summary: "Provides service management principles for improving IT operations, value delivery, support practices, and process maturity.",
+    learned: [
+      "Learned the ITIL 4 service value system, service value chain, four dimensions of service management, guiding principles, governance, and continual improvement concepts.",
+      "Connected ITIL practices such as incident management, problem management, service desk, service level management, release and deployment, and information security management to day-to-day operations.",
+      "Reinforced how structured service management improves reliability, stakeholder communication, user experience, operational consistency, and business-aligned technology delivery."
+    ]
   },
   {
     name: "Linux Essentials",
     issuer: "Linux Professional Institute",
     status: "Active",
     badge: "assets/badges/linux-essentials.png",
-    skills: ["Linux Administration", "Command Line", "Open Source"]
+    page: "certifications/linux-essentials.html",
+    skills: ["Bash", "Command Line", "DNS Client Configuration", "File Permissions", "Linux", "Linux File Permissions", "Linux User Management", "Open Source Software", "Security", "Shell Scripting"],
+    summary: "Introduces Linux systems, command-line usage, open-source concepts, filesystems, permissions, and administration basics.",
+    learned: [
+      "Practiced Linux command-line fundamentals, shell navigation, file management, command options, variables, quoting, and working efficiently with text-based tools.",
+      "Built familiarity with Linux distributions, open source software, common applications, operating system components, processes, programs, backups, archives, and simple shell scripts.",
+      "Connected Linux administration basics to security concepts such as users, groups, file permissions, public and private directories, system access, and practical lab workflows."
+    ]
   }
 ];
 
 const experienceList = document.querySelector("#experience-list");
 const skillGroupContainer = document.querySelector("#skill-groups");
 const certGrid = document.querySelector("#cert-grid");
+const certModal = document.querySelector("#cert-modal");
+const certModalContent = document.querySelector("#cert-modal-content");
+const brandLink = document.querySelector(".brand");
 const navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector("#site-nav");
 
@@ -143,7 +223,7 @@ function renderSkills() {
       return `
         <article class="skill-group">
           <h3>${group.title}</h3>
-          <div class="skill-list">${skills}</div>
+          <p class="skill-line">${skills}</p>
         </article>
       `;
     })
@@ -167,18 +247,112 @@ function renderCertifications() {
         : `<div class="cert-badge">${initials}</div>`;
 
       return `
-        <article class="cert-card">
+        <button class="cert-card" type="button" data-cert-index="${certifications.indexOf(cert)}" aria-label="${cert.page ? `Open page for ${cert.name}` : `View details for ${cert.name}`}">
           ${badge}
           <h3>${cert.name}</h3>
           <p>${cert.issuer}</p>
-          ${cert.skills ? `<div class="cert-skills">${cert.skills.map((skill) => `<span>${skill}</span>`).join("")}</div>` : ""}
-        </article>
+        </button>
       `;
     })
     .join("");
 }
 
+function preloadCertificationBadges() {
+  certifications.forEach((cert) => {
+    if (!cert.badge) {
+      return;
+    }
+
+    const image = new Image();
+    image.src = cert.badge;
+  });
+}
+
+function openCertificationModal(cert) {
+  const badgeClass = cert.issuer === "CompTIA" ? " cert-badge-comptia" : "";
+  const badge = cert.badge
+    ? `<img class="cert-modal-badge${badgeClass}" src="${cert.badge}" alt="${cert.issuer} ${cert.name} certification badge">`
+    : "";
+  const learned = cert.learned.map((item) => `<li>${item}</li>`).join("");
+  const skills = cert.skillGroups
+    ? cert.skillGroups
+        .map((group) => {
+          const groupSkills = group.skills.map((skill) => `<span>${skill}</span>`).join("");
+          return `
+            <div class="cert-skill-group">
+              <p>${group.title}</p>
+              <div class="cert-skills cert-modal-skills">${groupSkills}</div>
+            </div>
+          `;
+        })
+        .join("")
+    : `<div class="cert-skills cert-modal-skills">${cert.skills.map((skill) => `<span>${skill}</span>`).join("")}</div>`;
+
+  certModalContent.innerHTML = `
+    <header class="cert-modal-header">
+      ${badge}
+      <h3 id="cert-modal-title">${cert.name}</h3>
+      <p>${cert.issuer}</p>
+    </header>
+    <p class="cert-modal-summary">${cert.summary}</p>
+    <div class="cert-modal-divider"></div>
+    <p class="cert-modal-label">What I learned</p>
+    <ul class="cert-modal-list">${learned}</ul>
+    <p class="cert-modal-label cert-modal-skills-label">Related skills</p>
+    <div class="cert-modal-skill-groups">${skills}</div>
+  `;
+
+  certModal.classList.add("is-open");
+  certModal.setAttribute("aria-hidden", "false");
+  document.body.classList.add("modal-open");
+  certModal.querySelector("[data-cert-close]").focus();
+}
+
+function closeCertificationModal() {
+  certModal.classList.remove("is-open");
+  certModal.setAttribute("aria-hidden", "true");
+  document.body.classList.remove("modal-open");
+}
+
+function setupCertifications() {
+  certGrid.addEventListener("click", (event) => {
+    const card = event.target.closest("[data-cert-index]");
+
+    if (!card) {
+      return;
+    }
+
+    const cert = certifications[Number(card.dataset.certIndex)];
+
+    if (cert.page) {
+      window.location.href = cert.page;
+      return;
+    }
+
+    openCertificationModal(cert);
+  });
+
+  certModal.addEventListener("click", (event) => {
+    if (event.target.matches("[data-cert-close]")) {
+      closeCertificationModal();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && certModal.classList.contains("is-open")) {
+      closeCertificationModal();
+    }
+  });
+}
+
 function setupNavigation() {
+  brandLink.addEventListener("click", (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+    siteNav.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+  });
+
   navToggle.addEventListener("click", () => {
     const isOpen = siteNav.classList.toggle("is-open");
     navToggle.setAttribute("aria-expanded", String(isOpen));
@@ -195,4 +369,6 @@ function setupNavigation() {
 renderExperience();
 renderSkills();
 renderCertifications();
+preloadCertificationBadges();
+setupCertifications();
 setupNavigation();

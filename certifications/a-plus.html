@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A+ certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | A+">
+    <meta property="og:description" content="CompTIA A+ credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/a-plus.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | A+">
+    <meta name="twitter:description" content="CompTIA A+ credential proof and demonstrated skills.">
+    <title>Kevin Luna | A+</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>A+</h1>
+        <p class="lede">
+          CompTIA A+ validates practical IT support knowledge across device
+          configuration, operating systems, troubleshooting, backup and
+          recovery, security fundamentals, malware removal, and core service
+          support workflows.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="A+ certificate">
+        <img src="../assets/certifications/comptia-a-plus-certificate-hq.png?v=2" alt="CompTIA A+ certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>IT support fundamentals with a security mindset.</h2>
+          <p>
+            The CompTIA A+ certification focuses on the hands-on support skills
+            needed to configure devices, troubleshoot systems, support users,
+            and maintain secure and reliable endpoints.
+          </p>
+          <p>
+            For my portfolio, this credential represents the technical support
+            foundation that helped me build practical fluency with endpoints,
+            operating systems, service workflows, and the security basics that
+            keep users productive.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Built foundational knowledge across endpoint support, operating systems, device configuration, mobile support, cloud concepts, virtualization, and user-facing troubleshooting.</li>
+            <li>Practiced practical support workflows for diagnosing system issues, restoring services, documenting findings, and communicating clearly with users.</li>
+            <li>Connected IT support fundamentals to cybersecurity basics such as malware identification, secure configuration, privacy awareness, backup, and recovery.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Backup And Recovery</span>
+            <span>Cloud Computing</span>
+            <span>Cybersecurity</span>
+            <span>Help Desk</span>
+            <span>IT Support</span>
+            <span>Linux</span>
+            <span>Mac Support</span>
+            <span>Mobile Device Support</span>
+            <span>Networking</span>
+            <span>Operating Systems (OS)</span>
+            <span>System Configuration (SC)</span>
+            <span>Systems Administration</span>
+            <span>Technical Support</span>
+            <span>Troubleshooting</span>
+            <span>Virtualization</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Kevin Luna &bull; Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

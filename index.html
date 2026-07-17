@@ -3,9 +3,16 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Kevin Luna cybersecurity portfolio.">
-    <title>Kevin Luna | Security Analyst</title>
-    <link rel="stylesheet" href="styles.css?v=73">
+    <meta name="description" content="My Portfolio">
+    <meta property="og:title" content="Kevin Luna | Cybersecurity">
+    <meta property="og:description" content="My Portfolio">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | Cybersecurity">
+    <meta name="twitter:description" content="My Portfolio">
+    <title>Kevin Luna | Cybersecurity</title>
+    <link rel="stylesheet" href="styles.css?v=114">
   </head>
   <body>
     <header class="site-header">
@@ -33,12 +40,11 @@
           <p class="lede">
             A centralized place to showcase and track my professional journey.
             Everything from certifications, skills and tools, active hands-on
-            learning, communities, security articles and research.
+            learning, communities, labs and projects.
           </p>
           <div class="quick-links" aria-label="Primary links">
             <a href="mailto:kevinluna.is@outlook.com">Email</a>
             <a href="https://www.linkedin.com/in/kevin-luna-is" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="https://www.tryhackme.com/p/kevinluna.is" target="_blank" rel="noreferrer">TryHackMe</a>
             <a href="https://github.com/kevinluna-is" target="_blank" rel="noreferrer">GitHub</a>
           </div>
         </div>
@@ -52,32 +58,31 @@
       <section id="about" class="section about-section">
         <div class="about-intro">
           <p class="kicker">About Me</p>
-          <h2>Security-minded infrastructure, built for real environments.</h2>
+          <h2>The pursuit of mastery.</h2>
         </div>
         <div class="about-body">
           <p>
-            Technology has always fascinated me. I've always enjoyed understanding
-            how systems work, how they can be improved, and how thoughtful security
-            can help organizations operate with confidence. That curiosity naturally
-            led me to build a career where enterprise IT and cybersecurity come
-            together.
+            My journey into technology began with a desire to understand how
+            systems work, how they fail, and how they can be effectively secured.
+            What started as curiosity has grown into a career that blends
+            enterprise information technology and cybersecurity.
           </p>
           <p>
-            Today, that curiosity has grown into a career focused on security
-            operations, incident response, identity and access management, endpoint
-            security, and threat detection within complex multi-tenant environments.
-            My experience includes security analysis, phishing investigations,
-            vulnerability remediation, and implementing security practices guided
-            by frameworks such as MITRE ATT&CK, NIST CSF, CIS Controls, and PCI-DSS.
+            Today, I work across security operations, incident response, identity
+            and access management, endpoint security, and threat detection within
+            complex multi-tenant environments. My experience includes security
+            analysis, phishing investigations, vulnerability remediation, and
+            implementing security best practices aligned with industry standards
+            and frameworks.
           </p>
           <p>
-            What motivates me most is continuous learning. I enjoy tackling
-            technical challenges, exploring new technologies, and finding practical
-            ways to strengthen security without losing sight of the people and
-            businesses behind the systems. As technology continues to evolve, I'm
-            committed to growing alongside it, expanding my technical expertise
-            through hands-on experience, and helping organizations build secure,
-            resilient environments.
+            I am driven by continuous learning and self-improvement. I enjoy
+            tackling technical challenges, exploring new technologies, and finding
+            practical ways to strengthen security without losing sight of the
+            people and businesses behind the systems. As technology continues to
+            evolve, I'm committed to growing alongside it, expanding my technical
+            expertise through hands-on experience, and helping organizations build
+            secure, resilient environments.
           </p>
         </div>
       </section>
@@ -120,7 +125,7 @@
       <section id="certs" class="section">
         <div class="section-title narrow">
           <p class="kicker">Certifications</p>
-          <h2>Building knowledge and validating expertise.</h2>
+          <h2>Building knowledge<br>and validating expertise.</h2>
         </div>
         <div class="cert-grid" id="cert-grid"></div>
       </section>
@@ -163,7 +168,6 @@
             <a class="community-logo-link" href="https://discord.gg/GCNf5YZ5N" target="_blank" rel="noreferrer" aria-label="Join the Infosec Wizard Discord">
               <img class="community-logo community-logo-infosec" src="assets/community/infosec-wizard.png?v=3" alt="Infosec Wizard logo">
             </a>
-            <p class="meta">Active Learning Community</p>
             <h3>
               <a href="https://discord.gg/GCNf5YZ5N" target="_blank" rel="noreferrer">Infosec Wizard</a>
             </h3>
@@ -176,7 +180,6 @@
             <a class="community-logo-link" href="https://discord.gg/Wrpdd6Y7V" target="_blank" rel="noreferrer" aria-label="Join the Level Effect Discord">
               <img class="community-logo community-logo-level-effect" src="assets/community/level-effect.png?v=2" alt="Level Effect logo">
             </a>
-            <p class="meta">Active Learning Community</p>
             <h3>Level Effect</h3>
             <p>
               A cybersecurity focused community and training platform helping
@@ -202,10 +205,18 @@
       </section>
     </main>
 
+    <div class="cert-modal" id="cert-modal" aria-hidden="true">
+      <div class="cert-modal-backdrop" data-cert-close></div>
+      <section class="cert-modal-panel" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+        <button class="cert-modal-close" type="button" data-cert-close aria-label="Close certification details">×</button>
+        <div class="cert-modal-content" id="cert-modal-content"></div>
+      </section>
+    </div>
+
     <footer>
       <span>© Kevin Luna • Built on GitHub Pages</span>
     </footer>
 
-    <script src="app.js?v=20"></script>
+    <script src="app.js?v=41"></script>
   </body>
 </html>

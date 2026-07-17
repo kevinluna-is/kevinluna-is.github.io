@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Network+ certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | Network+">
+    <meta property="og:description" content="CompTIA Network+ credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/network-plus.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | Network+">
+    <meta name="twitter:description" content="CompTIA Network+ credential proof and demonstrated skills.">
+    <title>Kevin Luna | Network+</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>Network+</h1>
+        <p class="lede">
+          CompTIA Network+ validates foundational networking knowledge across
+          wired and wireless networks, network devices, connectivity,
+          troubleshooting, network security, cloud networking, and resilient
+          infrastructure operations.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="Network+ certificate">
+        <img src="../assets/certifications/comptia-network-plus-certificate-hq.png?v=2" alt="CompTIA Network+ certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Networking fundamentals for reliable infrastructure.</h2>
+          <p>
+            The CompTIA Network+ certification focuses on the knowledge needed
+            to troubleshoot, configure, manage, and secure enterprise network
+            environments.
+          </p>
+          <p>
+            For my portfolio, this credential represents the infrastructure
+            foundation behind secure operations: understanding how networks are
+            built, how connectivity is maintained, and how network controls
+            support reliable business systems.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Strengthened understanding of routing, switching, DNS, DHCP, WAN connectivity, VPNs, wireless networks, virtualization, and core network services.</li>
+            <li>Practiced structured network troubleshooting across connectivity, configuration, performance, availability, and secure access scenarios.</li>
+            <li>Connected network management, network security, cloud networking, vulnerability management, and resilient infrastructure concepts to operational support work.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>BCDR</span>
+            <span>Cloud Networking</span>
+            <span>DHCP</span>
+            <span>Domain Name System (DNS)</span>
+            <span>Infrastructure As Code (IaC)</span>
+            <span>Network Management</span>
+            <span>Network Security</span>
+            <span>Network Troubleshooting</span>
+            <span>Routing And Switching</span>
+            <span>Software Defined Networking</span>
+            <span>System/Network Configuration</span>
+            <span>Virtualization</span>
+            <span>Virtual Private Networking (VPN)</span>
+            <span>Vulnerability Management</span>
+            <span>Wide Area Network (WAN)</span>
+            <span>Wireless Networks</span>
+            <span>Wireless Technologies</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Kevin Luna &bull; Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

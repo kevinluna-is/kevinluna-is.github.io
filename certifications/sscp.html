@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SSCP certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | SSCP">
+    <meta property="og:description" content="Systems Security Certified Practitioner credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/sscp.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | SSCP">
+    <meta name="twitter:description" content="Systems Security Certified Practitioner credential proof and demonstrated skills.">
+    <title>Kevin Luna | SSCP</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>Systems Security<br>Certified Practitioner</h1>
+        <p class="lede">
+          The SSCP validates practical knowledge for implementing, monitoring,
+          and administering secure IT infrastructure across access controls,
+          security operations, risk management, incident response, systems
+          security, and network security.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="SSCP certificate">
+        <img src="../assets/certifications/isc2-sscp-certificate.png" alt="ISC2 Systems Security Certified Practitioner certificate for Kevin Alexander Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Security administration grounded in real infrastructure.</h2>
+          <p>
+            The Systems Security Certified Practitioner credential confirms
+            hands-on security knowledge for professionals responsible for
+            administering, monitoring, and protecting operational IT
+            environments.
+          </p>
+          <p>
+            For my portfolio, this certification represents the bridge between
+            enterprise infrastructure and cybersecurity: understanding how
+            systems are built, how access is controlled, how risk is managed,
+            and how security operations support resilient environments.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Applied access control concepts across authentication, authorization, least privilege, identity lifecycle management, and administrative security responsibilities.</li>
+            <li>Security operations knowledge for monitoring environments, responding to incidents, supporting recovery, and maintaining resilient systems.</li>
+            <li>Risk-aware infrastructure thinking across systems security, application security, communications security, cryptography, and network security.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Access Controls</span>
+            <span>Application Security</span>
+            <span>Communications Security</span>
+            <span>Cryptography</span>
+            <span>Incident Recovery</span>
+            <span>Incident Response</span>
+            <span>Network Security</span>
+            <span>Risk Analysis</span>
+            <span>Risk Identification</span>
+            <span>Risk Monitoring</span>
+            <span>Security Administration</span>
+            <span>Security Operations</span>
+            <span>Systems Security</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>© Kevin Luna • Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

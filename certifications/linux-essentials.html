@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Linux Essentials certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | Linux Essentials">
+    <meta property="og:description" content="Linux Essentials credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/linux-essentials.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | Linux Essentials">
+    <meta name="twitter:description" content="Linux Essentials credential proof and demonstrated skills.">
+    <title>Kevin Luna | Linux Essentials</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>Linux<br>Essentials</h1>
+        <p class="lede">
+          Linux Essentials validates foundational Linux and open source
+          knowledge across command-line usage, files, permissions, users and
+          groups, simple scripting, backups, archives, and core operating system
+          concepts.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="Linux Essentials certificate">
+        <img src="../assets/certifications/lpi-linux-essentials-certificate-hq.png?v=2" alt="Linux Essentials certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Foundational Linux fluency for technical work.</h2>
+          <p>
+            The Linux Essentials certificate focuses on the basic Linux and open
+            source knowledge needed to understand distributions, work in the
+            shell, navigate files, manage permissions, and recognize how Linux
+            systems fit into modern IT environments.
+          </p>
+          <p>
+            For my portfolio, this credential represents the operating system
+            foundation behind security tools, log analysis, scripting,
+            administration, and hands-on lab work where Linux is part of the
+            daily workflow.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Practiced Linux command-line fundamentals, shell navigation, file management, command options, variables, quoting, and working efficiently with text-based tools.</li>
+            <li>Built familiarity with Linux distributions, open source software, common applications, operating system components, processes, programs, backups, archives, and simple shell scripts.</li>
+            <li>Connected Linux administration basics to security concepts such as users, groups, file permissions, public and private directories, system access, and practical lab workflows.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Bash</span>
+            <span>Command Line</span>
+            <span>DNS Client Configuration</span>
+            <span>File Permissions</span>
+            <span>Linux</span>
+            <span>Linux File Permissions</span>
+            <span>Linux User Management</span>
+            <span>Open Source Software</span>
+            <span>Security</span>
+            <span>Shell Scripting</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Kevin Luna &bull; Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>

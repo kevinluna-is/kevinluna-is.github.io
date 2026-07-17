@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Security+ certification detail for Kevin Luna.">
+    <meta property="og:title" content="Kevin Luna | Security+">
+    <meta property="og:description" content="CompTIA Security+ credential proof and demonstrated skills.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kevinluna-is.github.io/certifications/security-plus.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kevin Luna | Security+">
+    <meta name="twitter:description" content="CompTIA Security+ credential proof and demonstrated skills.">
+    <title>Kevin Luna | Security+</title>
+    <link rel="stylesheet" href="../styles.css?v=113">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Kevin Luna</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a href="../index.html#about">About Me</a>
+        <a href="../index.html#work">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#certs">Certifications</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../index.html#community">Community</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="credential-page">
+      <section class="section credential-hero">
+        <a class="back-link" href="../index.html#certs">Back to certifications</a>
+        <h1>Security+</h1>
+        <p class="lede">
+          CompTIA Security+ validates foundational cybersecurity knowledge
+          across threats, attacks, vulnerabilities, risk management, security
+          architecture, operations, identity, and defensive controls.
+        </p>
+      </section>
+
+      <section class="section credential-proof-stage" aria-label="Security+ certificate">
+        <img src="../assets/certifications/comptia-security-plus-certificate-hq.png?v=2" alt="CompTIA Security+ certificate for Kevin Luna">
+      </section>
+
+      <section class="section credential-content">
+        <article class="credential-block credential-overview">
+          <p class="kicker">Overview</p>
+          <h2>Core security knowledge for resilient environments.</h2>
+          <p>
+            The CompTIA Security+ certification focuses on the baseline
+            security knowledge needed to perform core cybersecurity functions
+            across modern IT environments.
+          </p>
+          <p>
+            For my portfolio, this credential represents a strong security
+            foundation: identifying threats, understanding risk, applying secure
+            configuration concepts, supporting defensive operations, and
+            communicating practical security improvements.
+          </p>
+        </article>
+
+        <article class="credential-block">
+          <p class="kicker glass-label">What I Learned</p>
+          <ul class="credential-list">
+            <li>Established foundational knowledge for identifying and addressing threats, attacks, vulnerabilities, and common defensive control gaps.</li>
+            <li>Connected risk management, threat management, cryptography, secure configuration, and network security concepts to practical security operations.</li>
+            <li>Reinforced security awareness, policy, incident readiness, and core protection practices used to support resilient enterprise environments.</li>
+          </ul>
+        </article>
+
+        <article class="credential-block credential-skills-block">
+          <p class="kicker glass-label">Skills</p>
+          <div class="cert-skills credential-skills">
+            <span>Access Control</span>
+            <span>Cryptography</span>
+            <span>Cyber Forensics</span>
+            <span>Data Security</span>
+            <span>Disaster Recovery Planning</span>
+            <span>Firewall Configuration</span>
+            <span>Information Security Management</span>
+            <span>Malware Identification</span>
+            <span>Mobile Device Security</span>
+            <span>Network Security</span>
+            <span>Security Awareness</span>
+            <span>Security Configuration</span>
+            <span>Security Management</span>
+            <span>Security Policies</span>
+            <span>Threat Detection</span>
+            <span>Threat Management</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; Kevin Luna &bull; Built on GitHub Pages</span>
+    </footer>
+
+    <script>
+      const navToggle = document.querySelector(".nav-toggle");
+      const siteNav = document.querySelector("#site-nav");
+
+      navToggle.addEventListener("click", () => {
+        const isOpen = siteNav.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", String(isOpen));
+      });
+
+      siteNav.addEventListener("click", (event) => {
+        if (event.target.matches("a")) {
+          siteNav.classList.remove("is-open");
+          navToggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    </script>
+  </body>
+</html>
