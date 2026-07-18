@@ -3,21 +3,22 @@ const experience = [
     company: "It's IT LLC",
     role: "Information Systems Specialist II",
     bullets: [
-      "Investigate and respond to 25+ security events daily using Splunk SIEM and Datto EDR across 1,000+ endpoints and 50 managed client environments.",
-      "Execute containment, remediation, and recovery for malware infections and account compromise incidents.",
-      "Maintain zero-trust endpoint controls through ThreatLocker application allowlisting and policy enforcement.",
-      "Manage Microsoft Entra ID across 50 M365 environments, including MFA, conditional access, lifecycle management, and least-privilege controls.",
-      "Investigate phishing and email-based threats using Inky and Hornetsecurity, including email tracing, malicious content analysis, and mail flow review.",
-      "Tune SaaS Alerts detections and implement security recommendations that improved average tenant security scores by 8-12%."
+      "Investigate and respond to 25+ daily security events using SIEM and EDR technologies.",
+      "Perform incident response activities for malware infections and account compromise incidents.",
+      "Implement identity and access management controls across complex Microsoft 365 environments, contributing to a 25% reduction in account compromise events.",
+      "Engineer zero-trust endpoint security controls through application allowlisting and policy enforcement.",
+      "Improve Microsoft 365 security posture through compliance-aligned security controls, contributing to average tenant security score improvements of 8-12%.",
+      "Investigate and remediate phishing attempts and email-based threats through email tracing and malicious content analysis."
     ]
   },
   {
     company: "Sarasota County Schools",
     role: "Technology Support Professional",
     bullets: [
-      "Delivered enterprise technical support while minimizing disruption to business and educational operations.",
-      "Administered Microsoft 365, Microsoft Entra ID, Group Policy, SCCM, and Windows account management.",
-      "Supported endpoint deployment, asset lifecycle management, auditing, and maintenance activities."
+      "Delivered enterprise technical support services across educational and administrative environments.",
+      "Maintained network infrastructure and endpoint systems to support secure and reliable operations.",
+      "Administered Microsoft 365, Microsoft Entra ID, SCCM, and Group Policy configurations.",
+      "Supported endpoint deployment, asset lifecycle management, and device maintenance activities."
     ]
   }
 ];
@@ -25,27 +26,23 @@ const experience = [
 const skillGroups = [
   {
     title: "Security Operations",
-    skills: ["Security Monitoring", "Alert Triage", "Incident Response", "Threat Detection", "Root Cause Analysis", "Containment And Remediation"]
+    skills: ["Security Monitoring", "Alert Triage", "Incident Response", "Threat Detection"]
   },
   {
-    title: "Identity and Access Management",
-    skills: ["Microsoft Entra ID", "IAM", "MFA", "Conditional Access", "Least Privilege", "User Lifecycle Management"]
+    title: "Identity & Access Management",
+    skills: ["Microsoft Entra ID", "IAM", "MFA", "Conditional Access", "Least Privilege"]
   },
   {
-    title: "Endpoint and Email Security",
-    skills: ["Endpoint Security", "EDR", "MDR", "Application Allowlisting", "Email Security", "Phishing Analysis"]
+    title: "Email & Endpoint Security",
+    skills: ["Email Security", "Phishing Analysis", "Endpoint Security", "Zero-Trust Application Control"]
   },
   {
-    title: "Security Tools",
-    skills: ["Splunk SIEM", "Datto EDR", "ThreatLocker", "SaaS Alerts", "Inky", "Hornetsecurity", "Wireshark", "Nmap"]
+    title: "Platforms & Technologies",
+    skills: ["Splunk SIEM", "Datto EDR/MDR", "ThreatLocker", "Huntress", "Inky", "BullPhish ID", "DarkWeb ID"]
   },
   {
-    title: "Scripting and Administration",
-    skills: ["PowerShell", "Python", "Microsoft 365", "Group Policy", "SCCM", "Windows Account Management"]
-  },
-  {
-    title: "Frameworks and Compliance",
-    skills: ["MITRE ATT&CK", "NIST CSF", "CIS Controls", "PCI-DSS", "Security Hardening", "Vulnerability Remediation"]
+    title: "Tools & Scripting",
+    skills: ["Wireshark", "Nmap", "CyberChef", "Bash", "PowerShell", "Python"]
   }
 ];
 

@@ -389,6 +389,27 @@ h3 {
   font-size: clamp(3.35rem, 7vw, 6.4rem);
 }
 
+#work h2 {
+  font-size: clamp(2rem, 4.4vw, 4.15rem);
+}
+
+#work.split {
+  grid-template-columns: minmax(24rem, 0.92fr) minmax(0, 1.08fr);
+}
+
+.no-wrap {
+  white-space: nowrap;
+}
+
+.work-summary-label {
+  margin-top: 2rem;
+  margin-bottom: 0.55rem;
+}
+
+.work-summary {
+  line-height: 1.58;
+}
+
 .about-body {
   display: grid;
   gap: 1.15rem;
@@ -397,7 +418,7 @@ h3 {
 
 .about-body p {
   color: var(--muted);
-  font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+  font-size: 1.06rem;
 }
 
 .about-cert-tiles {
@@ -457,7 +478,7 @@ h3 {
 
 .snapshot div {
   display: grid;
-  grid-template-rows: auto auto;
+  grid-template-rows: 3rem 2.75rem;
   align-content: center;
   justify-items: center;
   row-gap: 0.42rem;
@@ -472,6 +493,7 @@ h3 {
 }
 
 .snapshot span {
+  align-self: end;
   display: inline-block;
   background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
   background-clip: text;
@@ -483,6 +505,7 @@ h3 {
 }
 
 .snapshot p {
+  align-self: start;
   max-width: 13rem;
   margin-bottom: 0;
   font-size: 0.98rem;
@@ -539,6 +562,11 @@ h3 {
   line-height: 1.55;
 }
 
+#work .work-summary {
+  font-size: 1.06rem;
+  line-height: 1.58;
+}
+
 .stack {
   display: grid;
   gap: 1rem;
@@ -559,6 +587,7 @@ h3 {
 
 .line-item .company-name,
 .education-item .meta,
+.section-title .work-summary-label,
 .glass-label {
   display: inline-block;
   background: linear-gradient(135deg, #b9dcff 0%, var(--accent) 38%, var(--glow-purple) 100%);
